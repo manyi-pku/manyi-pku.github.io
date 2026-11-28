@@ -15,10 +15,10 @@ website:
     contents:
       - text: "Home"
         href: index.qmd
-      - text: "Research"
-        href: research.qmd
       - text: "Publications"
         href: publications.qmd
+      - text: "Research Topics"
+        href: research.qmd
       - text: "People"
         href: people.qmd
       - text: "Bio"
