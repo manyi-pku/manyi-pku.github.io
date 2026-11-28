@@ -2,6 +2,18 @@
 title: "Research Topics"
 ---
 
+## Bacterial circling in complex fluids {#bacterial-circling .research-topic}
+
+::: {.topic-figure}
+![](images/bacterial-circling.png){fig-alt="A bacterium swimming above a wall. Arrows show opposite rotations of the cell body and flagellar bundle, and a dashed arc traces the swimming path."}
+:::
+
+::: {.topic-abstract}
+Under a microscope, an *E. coli* cell swimming along a glass surface often traces circles. The cell propels itself by spinning a bundle of thin filaments. Some liquids flow more easily the faster they are stirred. We study how this changes the path of a bacterium near a wall.
+:::
+
+[View poster](files/posters/bacterial-circling.html){.topic-button}
+
 ## Janus particle propulsion in complex fluids {#janus-propulsion .research-topic}
 
 ::: {.topic-figure}
@@ -9,19 +21,7 @@ title: "Research Topics"
 :::
 
 ::: {.topic-abstract}
-A Janus particle swims by creating a solute gradient. Our model predicts that shear thinning can slow a sphere or speed up a slender spheroid. Elongation also breaks the symmetry that cancels the leading viscoelastic speed correction for a half-coated sphere.
+A Janus particle has two faces with different surface properties. If a chemical reaction takes place on just one face, dissolved molecules can build up on that side. This imbalance can set the liquid flowing along the surface and make the particle swim. We study how its shape and the surrounding liquid affect its speed.
 :::
 
 [View slides](presentations/26-janus-complex-propulsion/overview/){.topic-button}
-
-## How does fluid rheology affect bacterial circling near walls? {#bacterial-circling .research-topic}
-
-::: {.topic-figure}
-![](images/bacterial-circling.png){fig-alt="A bacterium swimming above a wall. Arrows show opposite rotations of the cell body and flagellar bundle, and a dashed arc traces the swimming path."}
-:::
-
-::: {.topic-abstract}
-Near a wall, the counter-rotation of the cell body and flagellar bundle bends the path of *E. coli* into a circle. A swirling-squirmer model predicts that shear thinning can reduce the curvature of this path and even reverse the direction of circling while the swimmer continues forward.
-:::
-
-[Poster forthcoming]{.topic-status}
