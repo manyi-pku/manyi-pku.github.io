@@ -56,21 +56,31 @@
   {
     "objectID": "research.html",
     "href": "research.html",
-    "title": "Research",
+    "title": "Research Topics",
     "section": "",
-    "text": "How does particle shape change propulsion in shear-thinning and viscoelastic fluids?\nView slides\nRelated papers\nShear thinning · Viscoelasticity",
+    "text": "A Janus particle swims by creating a solute gradient. Our model predicts that shear thinning can slow a sphere or speed up a slender spheroid. Elongation also breaks the symmetry that cancels the leading viscoelastic speed correction for a half-coated sphere.\n\nView slides",
     "crumbs": [
-      "Research"
+      "Research Topics"
     ]
   },
   {
     "objectID": "research.html#janus-propulsion",
     "href": "research.html#janus-propulsion",
-    "title": "Research",
+    "title": "Research Topics",
     "section": "",
-    "text": "How does particle shape change propulsion in shear-thinning and viscoelastic fluids?\nView slides\nRelated papers\nShear thinning · Viscoelasticity",
+    "text": "A Janus particle swims by creating a solute gradient. Our model predicts that shear thinning can slow a sphere or speed up a slender spheroid. Elongation also breaks the symmetry that cancels the leading viscoelastic speed correction for a half-coated sphere.\n\nView slides",
     "crumbs": [
-      "Research"
+      "Research Topics"
+    ]
+  },
+  {
+    "objectID": "research.html#bacterial-circling",
+    "href": "research.html#bacterial-circling",
+    "title": "Research Topics",
+    "section": "How does fluid rheology affect bacterial circling near walls?",
+    "text": "How does fluid rheology affect bacterial circling near walls?\n\n\n\n\nNear a wall, the counter-rotation of the cell body and flagellar bundle bends the path of E. coli into a circle. A swirling-squirmer model predicts that shear thinning can reduce the curvature of this path and even reverse the direction of circling while the swimmer continues forward.\n\nPoster forthcoming",
+    "crumbs": [
+      "Research Topics"
     ]
   },
   {
@@ -92,7 +102,7 @@
     "href": "publications.html",
     "title": "Publications",
     "section": "",
-    "text": "21. Viscoelastic propulsion of self-diffusiophoretic particles, Q. Zhao, G. Zhu and Y. Man. (submitted). Topic slides",
+    "text": "21. Viscoelastic propulsion of self-diffusiophoretic particles, Q. Zhao, G. Zhu and Y. Man. (submitted). Slides",
     "crumbs": [
       "Publications"
     ]
@@ -102,7 +112,7 @@
     "href": "publications.html#submitted",
     "title": "Publications",
     "section": "",
-    "text": "21. Viscoelastic propulsion of self-diffusiophoretic particles, Q. Zhao, G. Zhu and Y. Man. (submitted). Topic slides",
+    "text": "21. Viscoelastic propulsion of self-diffusiophoretic particles, Q. Zhao, G. Zhu and Y. Man. (submitted). Slides",
     "crumbs": [
       "Publications"
     ]
@@ -132,7 +142,7 @@
     "href": "publications.html#section-2",
     "title": "Publications",
     "section": "2024",
-    "text": "2024\n12. Feeding rates in sessile versus motile ciliates are hydrodynamically equivalent, J. Liu, Y. Man, J.H. Costello and E. Kanso. eLife, 13:RP99003, 2024. PDF | DOI\n11. Self-diffusiophoretic propulsion of a spheroidal particle in a shear-thinning fluid, G. Zhu, B. vanGogh, L. Zhu, O.S. Pak and Y. Man. J. Fluid Mech., vol. 986, A39, 2024. PDF | DOI | Topic slides\n10. Hydrodynamic bound states of rotating microcylinders in a confining geometry, H. Guo, Y. Man and H. Zhu. Phys. Rev. Fluids, 9, 014102, 2024. PDF | DOI",
+    "text": "2024\n12. Feeding rates in sessile versus motile ciliates are hydrodynamically equivalent, J. Liu, Y. Man, J.H. Costello and E. Kanso. eLife, 13:RP99003, 2024. PDF | DOI\n11. Self-diffusiophoretic propulsion of a spheroidal particle in a shear-thinning fluid, G. Zhu, B. vanGogh, L. Zhu, O.S. Pak and Y. Man. J. Fluid Mech., vol. 986, A39, 2024. PDF | DOI | Slides\n10. Hydrodynamic bound states of rotating microcylinders in a confining geometry, H. Guo, Y. Man and H. Zhu. Phys. Rev. Fluids, 9, 014102, 2024. PDF | DOI",
     "crumbs": [
       "Publications"
     ]
