@@ -1,0 +1,20 @@
+---
+title: "Research"
+---
+
+:::: {.research-topic}
+::: {.topic-figure}
+![](images/janus-propulsion.png){fig-alt="Half-coated spheroidal Janus particle moving through a polymer solution."}
+:::
+
+::: {.topic-description}
+## Janus particle propulsion in complex fluids {#janus-propulsion}
+
+How does particle shape change propulsion in shear-thinning and viscoelastic fluids?
+
+[View slides](presentations/26-janus-complex-propulsion/overview/){.btn .btn-outline-primary}
+
+**Related papers**\
+[Shear thinning](publications.qmd#janus-shear-thinning) · [Viscoelasticity](publications.qmd#janus-viscoelasticity)
+:::
+::::

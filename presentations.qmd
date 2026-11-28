@@ -1,7 +1,6 @@
 ---
-title: "Presentations"
+title: "Talks"
 ---
-
 
 ## 2026
 
@@ -15,9 +14,7 @@ November 4 · Workshop on Soft Matter and Active Fluids · Institute of Mechanic
 10 月 18 日 · 第三届极端流动与多过程问题研讨会 · 南昌
 
 **Geometry Can Qualitatively Change Rheological Effects on Propulsion**  
-August 17 · IUTAM Symposium on Diversity-Driven Innovations in Complex Fluids for Advanced Manufacturing · Beijing  
-[Slides](presentations/26-janus-complex-propulsion/2026-08-iutam/)
+August 17 · IUTAM Symposium on Diversity-Driven Innovations in Complex Fluids for Advanced Manufacturing · Beijing
 
 **Propulsion of a Spheroidal Self-Diffusiophoretic Particle in Complex Fluids**  
-June 22 · 20th U.S. National Congress on Theoretical and Applied Mechanics · Pasadena  
-[Slides](presentations/26-janus-complex-propulsion/2026-06-usnctam26/)
+June 22 · 20th U.S. National Congress on Theoretical and Applied Mechanics · Pasadena

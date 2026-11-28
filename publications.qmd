@@ -5,8 +5,9 @@ page-layout: article
 
 ## Submitted
 
-**21.** **Viscoelastic propulsion of self-diffusiophoretic particles**, Q. Zhao, G. Zhu and Y. Man.
+[**21.**]{#janus-viscoelasticity} **Viscoelastic propulsion of self-diffusiophoretic particles**, Q. Zhao, G. Zhu and Y. Man.
 *(submitted).*
+[Topic slides](presentations/26-janus-complex-propulsion/overview/){target="_blank"}
 
 <br>
 <hr>
@@ -53,9 +54,9 @@ page-layout: article
 *eLife*, 13:RP99003, 2024.
 [PDF](files/papers/12.pdf){target="_blank"} | [DOI](https://elifesciences.org/reviewed-preprints/99003#){target="_blank"}
 
-**11.** **Self-diffusiophoretic propulsion of a spheroidal particle in a shear-thinning fluid**, G. Zhu, B. vanGogh, L. Zhu, O.S. Pak and Y. Man.
+[**11.**]{#janus-shear-thinning} **Self-diffusiophoretic propulsion of a spheroidal particle in a shear-thinning fluid**, G. Zhu, B. vanGogh, L. Zhu, O.S. Pak and Y. Man.
 *J. Fluid Mech.*, vol. 986, A39, 2024.
-[PDF](files/papers/11.pdf){target="_blank"} | [DOI](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/selfdiffusiophoretic-propulsion-of-a-spheroidal-particle-in-a-shearthinning-fluid/27AC0443994A1186CC5682BF016950B9){target="_blank"}
+[PDF](files/papers/11.pdf){target="_blank"} | [DOI](https://www.cambridge.org/core/journals/journal-of-fluid-mechanics/article/selfdiffusiophoretic-propulsion-of-a-spheroidal-particle-in-a-shearthinning-fluid/27AC0443994A1186CC5682BF016950B9){target="_blank"} | [Topic slides](presentations/26-janus-complex-propulsion/overview/){target="_blank"}
 
 **10.** **Hydrodynamic bound states of rotating microcylinders in a confining geometry**, H. Guo, Y. Man and H. Zhu.
 *Phys. Rev. Fluids*, 9, 014102, 2024.
