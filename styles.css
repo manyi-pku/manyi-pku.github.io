@@ -1,3 +1,23 @@
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("files/fonts/SourceSans3.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("files/fonts/SourceSans3-Italic.woff2") format("woff2");
+  font-style: italic;
+  font-weight: 200 900;
+  font-display: swap;
+}
+
+:root {
+  --site-font-family: "Source Sans 3", system-ui, sans-serif;
+}
+
 /* Research Topics */
 main:has(section.research-topic) #title-block-header .title {
   font-size: 1.8rem;
