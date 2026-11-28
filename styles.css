@@ -1,1 +1,52 @@
 /* css styles */
+
+.research-topic {
+  display: grid;
+  grid-template-columns: minmax(10rem, 0.8fr) minmax(0, 1.6fr);
+  align-items: center;
+  gap: clamp(1.25rem, 4vw, 2.75rem);
+  padding-block: 1.5rem;
+  border-top: 1px solid var(--bs-border-color);
+}
+
+.research-topic .topic-figure {
+  display: grid;
+  place-items: center;
+  background: #f5f6f3;
+  border-radius: 0.5rem;
+}
+
+.research-topic .topic-figure p {
+  margin: 0;
+}
+
+.research-topic .topic-figure img {
+  display: block;
+  width: 100%;
+  max-height: 17rem;
+  object-fit: contain;
+}
+
+.research-topic h2 {
+  margin: 0 0 0.65rem;
+  padding: 0;
+  border: 0;
+  font-size: clamp(1.45rem, 3vw, 2rem);
+  line-height: 1.15;
+}
+
+.research-topic .topic-description > :last-child,
+.research-topic .topic-description section > :last-child {
+  margin-bottom: 0;
+}
+
+@media (max-width: 575.98px) {
+  .research-topic {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+  .research-topic .topic-figure img {
+    max-height: 13rem;
+  }
+}
