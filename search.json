@@ -1,103 +1,5 @@
 [
   {
-    "objectID": "presentations.html",
-    "href": "presentations.html",
-    "title": "Talks",
-    "section": "",
-    "text": "Geometry-Dependent Active Particle Propulsion in Complex Fluids\nNovember 6 · IUTAM Symposium on Multiscale Mechanics of Soft Tissues and Active Matter · Tsinghua University, Beijing\nGeometry-Dependent Active Particle Propulsion in Complex Fluids\nNovember 4 · Workshop on Soft Matter and Active Fluids · Institute of Mechanics, Chinese Academy of Sciences, Beijing\n复杂流体中主动粒子推进的几何–流变耦合\n10 月 18 日 · 第三届极端流动与多过程问题研讨会 · 南昌\nGeometry Can Qualitatively Change Rheological Effects on Propulsion\nAugust 17 · IUTAM Symposium on Diversity-Driven Innovations in Complex Fluids for Advanced Manufacturing · Beijing\nPropulsion of a Spheroidal Self-Diffusiophoretic Particle in Complex Fluids\nJune 22 · 20th U.S. National Congress on Theoretical and Applied Mechanics · Pasadena"
-  },
-  {
-    "objectID": "presentations.html#section",
-    "href": "presentations.html#section",
-    "title": "Talks",
-    "section": "",
-    "text": "Geometry-Dependent Active Particle Propulsion in Complex Fluids\nNovember 6 · IUTAM Symposium on Multiscale Mechanics of Soft Tissues and Active Matter · Tsinghua University, Beijing\nGeometry-Dependent Active Particle Propulsion in Complex Fluids\nNovember 4 · Workshop on Soft Matter and Active Fluids · Institute of Mechanics, Chinese Academy of Sciences, Beijing\n复杂流体中主动粒子推进的几何–流变耦合\n10 月 18 日 · 第三届极端流动与多过程问题研讨会 · 南昌\nGeometry Can Qualitatively Change Rheological Effects on Propulsion\nAugust 17 · IUTAM Symposium on Diversity-Driven Innovations in Complex Fluids for Advanced Manufacturing · Beijing\nPropulsion of a Spheroidal Self-Diffusiophoretic Particle in Complex Fluids\nJune 22 · 20th U.S. National Congress on Theoretical and Applied Mechanics · Pasadena"
-  },
-  {
-    "objectID": "people.html",
-    "href": "people.html",
-    "title": "People",
-    "section": "",
-    "text": "Zhao, Qiang (赵强) (2022 – Present) \nCui, Ziang (崔子昂) (2023 – Present) \nBian, Zi (边子) (2024 – Present) \nKuang, Le (匡乐) (2025 – Present)",
-    "crumbs": [
-      "People"
-    ]
-  },
-  {
-    "objectID": "people.html#current-members",
-    "href": "people.html#current-members",
-    "title": "People",
-    "section": "",
-    "text": "Zhao, Qiang (赵强) (2022 – Present) \nCui, Ziang (崔子昂) (2023 – Present) \nBian, Zi (边子) (2024 – Present) \nKuang, Le (匡乐) (2025 – Present)",
-    "crumbs": [
-      "People"
-    ]
-  },
-  {
-    "objectID": "people.html#alumni",
-    "href": "people.html#alumni",
-    "title": "People",
-    "section": "Alumni",
-    "text": "Alumni\n\nPhD Graduates\n\nSun, Xuyang (孙旭阳) (2021 – 2025)\n\nNow an Algorithm Engineer at Goertek Inc., Qingdao",
-    "crumbs": [
-      "People"
-    ]
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Man,Yi",
-    "section": "",
-    "text": "Man, Yi (满怡), Ph.D.\n\n\nAssistant Professor School of Mechanics and Engineering Science, Peking University\n\n\n\nEmail: yiman@pku.edu.cn Address: Room 4043, Enn Engineering Building, Haidian District, Beijing Research areas: Low-Reynolds-number flows, Biological Locomotion, Active Matter\n\n\n\n\n\n\n\n\n\nPKU Campus\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n  Previous    Next \n\n\n\n\nLocation\n\n\n\n\n📍 Enn Engineering Building, PKU Google Maps | Baidu Maps",
-    "crumbs": [
-      "Home"
-    ]
-  },
-  {
-    "objectID": "research.html",
-    "href": "research.html",
-    "title": "Research Topics",
-    "section": "",
-    "text": "Flagellated bacteria such as E. coli often swim in circles near solid surfaces. As the flagellar bundle spins to propel the cell forward, the cell body rotates the other way. Near a wall, fluid drag pushes the body and the bundle sideways in opposite directions, causing the cell to turn as it swims. We study how fluid rheology shapes these near-wall trajectories.\n\nView poster",
-    "crumbs": [
-      "Research Topics"
-    ]
-  },
-  {
-    "objectID": "research.html#bacterial-circling",
-    "href": "research.html#bacterial-circling",
-    "title": "Research Topics",
-    "section": "",
-    "text": "Flagellated bacteria such as E. coli often swim in circles near solid surfaces. As the flagellar bundle spins to propel the cell forward, the cell body rotates the other way. Near a wall, fluid drag pushes the body and the bundle sideways in opposite directions, causing the cell to turn as it swims. We study how fluid rheology shapes these near-wall trajectories.\n\nView poster",
-    "crumbs": [
-      "Research Topics"
-    ]
-  },
-  {
-    "objectID": "research.html#janus-propulsion",
-    "href": "research.html#janus-propulsion",
-    "title": "Research Topics",
-    "section": "Janus particle propulsion in complex fluids",
-    "text": "Janus particle propulsion in complex fluids\n\n\n\n\nJanus particles are a widely studied model system for self-propulsion. A common example is a particle with a catalytic coating on just one side. This asymmetry allows a surface reaction to propel it through the surrounding fluid. We study how particle shape affects swimming speed in complex fluids.\n\nView slides",
-    "crumbs": [
-      "Research Topics"
-    ]
-  },
-  {
-    "objectID": "teaching/index.html",
-    "href": "teaching/index.html",
-    "title": "Teaching Resources",
-    "section": "",
-    "text": "Free Precession\nInertia Ellipsoid\nLagrange Top\nRigid Body Toss"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
-  },
-  {
     "objectID": "publications.html",
     "href": "publications.html",
     "title": "Publications",
@@ -168,11 +70,99 @@
     ]
   },
   {
+    "objectID": "people.html",
+    "href": "people.html",
+    "title": "People",
+    "section": "",
+    "text": "Zhao, Qiang (赵强) (2022 – Present) \nCui, Ziang (崔子昂) (2023 – Present) \nBian, Zi (边子) (2024 – Present) \nKuang, Le (匡乐) (2025 – Present)",
+    "crumbs": [
+      "People"
+    ]
+  },
+  {
+    "objectID": "people.html#current-members",
+    "href": "people.html#current-members",
+    "title": "People",
+    "section": "",
+    "text": "Zhao, Qiang (赵强) (2022 – Present) \nCui, Ziang (崔子昂) (2023 – Present) \nBian, Zi (边子) (2024 – Present) \nKuang, Le (匡乐) (2025 – Present)",
+    "crumbs": [
+      "People"
+    ]
+  },
+  {
+    "objectID": "people.html#alumni",
+    "href": "people.html#alumni",
+    "title": "People",
+    "section": "Alumni",
+    "text": "Alumni\n\nPhD Graduates\n\nSun, Xuyang (孙旭阳) (2021 – 2025)\n\nNow an Algorithm Engineer at Goertek Inc., Qingdao",
+    "crumbs": [
+      "People"
+    ]
+  },
+  {
+    "objectID": "presentations.html",
+    "href": "presentations.html",
+    "title": "Talks",
+    "section": "",
+    "text": "Geometry-Dependent Active Particle Propulsion in Complex Fluids\nNovember 6 · IUTAM Symposium on Multiscale Mechanics of Soft Tissues and Active Matter · Tsinghua University, Beijing\nGeometry-Dependent Active Particle Propulsion in Complex Fluids\nNovember 4 · Workshop on Soft Matter and Active Fluids · Institute of Mechanics, Chinese Academy of Sciences, Beijing\n复杂流体中主动粒子推进的几何–流变耦合\n10 月 18 日 · 第三届极端流动与多过程问题研讨会 · 南昌\nGeometry Can Qualitatively Change Rheological Effects on Propulsion\nAugust 17 · IUTAM Symposium on Diversity-Driven Innovations in Complex Fluids for Advanced Manufacturing · Beijing\nPropulsion of a Spheroidal Self-Diffusiophoretic Particle in Complex Fluids\nJune 22 · 20th U.S. National Congress on Theoretical and Applied Mechanics · Pasadena"
+  },
+  {
+    "objectID": "presentations.html#section",
+    "href": "presentations.html#section",
+    "title": "Talks",
+    "section": "",
+    "text": "Geometry-Dependent Active Particle Propulsion in Complex Fluids\nNovember 6 · IUTAM Symposium on Multiscale Mechanics of Soft Tissues and Active Matter · Tsinghua University, Beijing\nGeometry-Dependent Active Particle Propulsion in Complex Fluids\nNovember 4 · Workshop on Soft Matter and Active Fluids · Institute of Mechanics, Chinese Academy of Sciences, Beijing\n复杂流体中主动粒子推进的几何–流变耦合\n10 月 18 日 · 第三届极端流动与多过程问题研讨会 · 南昌\nGeometry Can Qualitatively Change Rheological Effects on Propulsion\nAugust 17 · IUTAM Symposium on Diversity-Driven Innovations in Complex Fluids for Advanced Manufacturing · Beijing\nPropulsion of a Spheroidal Self-Diffusiophoretic Particle in Complex Fluids\nJune 22 · 20th U.S. National Congress on Theoretical and Applied Mechanics · Pasadena"
+  },
+  {
     "objectID": "teaching.html",
     "href": "teaching.html",
     "title": "Teaching Resources",
     "section": "",
     "text": "Free Precession\nInertia Ellipsoid\nLagrange Top\nRigid Body Toss"
+  },
+  {
+    "objectID": "teaching/index.html",
+    "href": "teaching/index.html",
+    "title": "Teaching Resources",
+    "section": "",
+    "text": "Free Precession\nInertia Ellipsoid\nLagrange Top\nRigid Body Toss"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site"
+  },
+  {
+    "objectID": "research.html",
+    "href": "research.html",
+    "title": "Research Topics",
+    "section": "",
+    "text": "Flagellated bacteria such as E. coli often swim in circles near solid surfaces. As the flagellar bundle spins to propel the cell forward, the cell body rotates the other way. Near a wall, fluid drag pushes the body and the bundle sideways in opposite directions, causing the cell to turn as it swims. We study how fluid rheology shapes these near-wall trajectories.\n\nView poster",
+    "crumbs": [
+      "Research Topics"
+    ]
+  },
+  {
+    "objectID": "research.html#bacterial-circling",
+    "href": "research.html#bacterial-circling",
+    "title": "Research Topics",
+    "section": "",
+    "text": "Flagellated bacteria such as E. coli often swim in circles near solid surfaces. As the flagellar bundle spins to propel the cell forward, the cell body rotates the other way. Near a wall, fluid drag pushes the body and the bundle sideways in opposite directions, causing the cell to turn as it swims. We study how fluid rheology shapes these near-wall trajectories.\n\nView poster",
+    "crumbs": [
+      "Research Topics"
+    ]
+  },
+  {
+    "objectID": "research.html#janus-propulsion",
+    "href": "research.html#janus-propulsion",
+    "title": "Research Topics",
+    "section": "Janus particle propulsion in complex fluids",
+    "text": "Janus particle propulsion in complex fluids\n\n\n\n\nJanus particles are a widely studied model system for self-propulsion. A common example is a particle with a catalytic coating on just one side. This asymmetry allows a surface reaction to propel it through the surrounding fluid. We study how particle shape affects swimming speed in complex fluids.\n\nView slides",
+    "crumbs": [
+      "Research Topics"
+    ]
   },
   {
     "objectID": "bio.html",
@@ -222,6 +212,16 @@
     "text": "Miscellaneous\n\n200-hour Yoga Alliance Certification, CorePower Yoga (Aug. 2018)",
     "crumbs": [
       "Bio"
+    ]
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Man,Yi",
+    "section": "",
+    "text": "Man, Yi (满怡), Ph.D.\n\n\nAssistant Professor School of Mechanics and Engineering Science, Peking University\n\n\n\nEmail: yiman@pku.edu.cn Address: Room 4043, Enn Engineering Building, Haidian District, Beijing Research areas: Low-Reynolds-number flows, Biological Locomotion, Active Matter\n\n\n\n\n\n\n\n\n\nPKU Campus\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n  Previous    Next \n\n\n\n\nLocation\n\n\n\n\n📍 Enn Engineering Building, PKU Google Maps | Baidu Maps",
+    "crumbs": [
+      "Home"
     ]
   }
 ]
