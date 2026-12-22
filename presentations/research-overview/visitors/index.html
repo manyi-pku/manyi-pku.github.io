@@ -731,11 +731,11 @@ content:"";flex:1;border-top:1.5px solid #b9c8d2;
 }
 .reveal .slides .studies {display:grid;grid-auto-flow:column;grid-auto-columns:1fr;gap:22px;margin-top:42px;}
 .reveal .slides .studies a {display:block;color:var(--ink);text-align:center;}
-.reveal .slides .studies a:hover {color:var(--accent);}
+.reveal .slides .studies a.is-pointed {color:var(--accent);}
 .reveal .slides .studies img {height:237px;width:100%;margin:auto;}
 @media screen and (prefers-reduced-motion:no-preference) {
-.reveal .slides .studies a img {transition:transform 180ms ease-out;}
-.reveal .slides .studies a:is(:hover,:focus-visible) img {transform:scale(1.09);}
+.reveal .slides .studies a img, .reveal .slides .hover-zoom {transition:transform 180ms ease-out;}
+.reveal .slides .studies a.is-pointed img, .reveal .slides .hover-zoom.is-pointed {transform:scale(1.09);}
 }
 .reveal .slides .studies a[href$="slip-sbt"] img {width:91%;}
 .reveal .slides .studies a[href$="navigation"] img {width:88%;}
@@ -5228,8 +5228,52 @@ window.QuartoSupport = function () {
         slide.append(footer);
       }
     }
-    if (!gallery) return;
+    // Only the current preview in Speaker View controls the audience window.
+    // Both windows load the same HTML. Identify items by link, ID or source
+    // order so a presenter can point from a much smaller preview.
+    const query = new URLSearchParams(location.search);
+    const preview = query.has('receiver');
+    if (preview && query.get('postMessageEvents') !== 'true') return;
+    const targets = Array.from(document.querySelectorAll('.slides .studies a, .slides .hover-zoom'),
+      (item, index) => [item, item.hash || item.id || index]);
+    const local = location.protocol === 'file:';
+    function pointAt(key) {
+      if (preview) {
+        window.parent.opener?.postMessage(
+          {type: 'slide-hover', key}, local ? '*' : location.origin
+        );
+      } else {
+        for (const [item, id] of targets) {
+          item.classList.toggle('is-pointed', id === key && deck.getCurrentSlide()?.contains(item));
+        }
+      }
+    }
+    for (const [item, id] of targets) {
+      item.addEventListener('pointerenter', () => pointAt(id));
+      item.addEventListener('pointerleave', () => pointAt(null));
+      item.addEventListener('focus', () => {
+        if (item.matches(':focus-visible')) pointAt(id);
+      });
+      item.addEventListener('blur', () => pointAt(null));
+    }
+    window.addEventListener('blur', () => pointAt(null));
+    if (preview) {
+      window.addEventListener('pagehide', () => pointAt(null));
+      return;
+    }
+    // The final pointer reset can arrive after the preview loses its opener.
+    let speakerFrame;
+    window.addEventListener('message', event => {
+      if (event.data?.type !== 'slide-hover' || !event.source) return;
+      if (event.origin !== location.origin && !(local && event.origin === 'null')) return;
+      if (event.source !== speakerFrame && event.source.parent?.opener !== window) return;
+      speakerFrame = event.source;
+      pointAt(event.data.key);
+    });
+    deck.on('slidechanged', () => pointAt(null));
+
     // Measure the selection before Reveal hides the outgoing page.
+    if (!gallery) return;
     let startBox;
     deck.on('beforeslidechange', ({indexh, indexv}) => {
       startBox = null;
