@@ -24,4 +24,4 @@ Flagellated bacteria such as *E. coli* often swim in circles near solid surfaces
 Janus particles are a widely studied model system for self-propulsion. A common example is a particle with a catalytic coating on just one side. This asymmetry allows a surface reaction to propel it through the surrounding fluid. We study how particle shape affects swimming speed in complex fluids.
 :::
 
-[View slides](presentations/26-janus-complex-propulsion/overview/){.topic-button}
+[View slides](presentations/janus-complex-propulsion/overview/){.topic-button}
