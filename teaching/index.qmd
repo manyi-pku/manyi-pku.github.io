@@ -6,3 +6,4 @@ title: "Teaching Resources"
 - [Inertia Ellipsoid](inertia-ellipsoid/)
 - [Lagrange Top](lagrange-top/)
 - [Rigid Body Toss](rigid-body-toss/)
+- [Three-Body Problem](three-body/)
